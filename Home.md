@@ -1,1 +1,7 @@
-Welcome to the OpenSource wiki!
+MySQL 관련 자료를 정리해 봅시다
+====
+
+MySQL에 대한 자료조사를 시작하고 
+
+각 운영체제 마다 설치방법을 지원해봅시다.
+
